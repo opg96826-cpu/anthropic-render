@@ -1,0 +1,5 @@
+node_modules/
+out/
+*.tmp.mp4
+chunk-*.mp4
+silent.mp4

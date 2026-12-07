@@ -1,0 +1,10 @@
+{
+  "name": "3d-kaz-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "3D Kaz renderer — low-poly 3D explainer video filmed in headless Chromium.",
+  "dependencies": {
+    "three": "0.160.0",
+    "playwright": "1.65.1"
+  }
+}
